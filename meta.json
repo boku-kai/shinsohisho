@@ -1,0 +1,31 @@
+{
+ "id": "w088",
+ "repo": "shinsohisho",
+ "repository": "https://github.com/boku-kai/shinsohisho",
+ "title": "深窓秘抄",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Shinso_Hisho.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Shinso_Hisho.jpg",
+   "width": 460,
+   "height": 221,
+   "license": "Public domain",
+   "artist": "Fujiwara no Kinto",
+   "credit": "[1]",
+   "description": "Shinsō Hishō (深窓秘抄)",
+   "date": "1008"
+  }
+ ],
+ "books": []
+}
